@@ -2,7 +2,7 @@
 
 Hello there, welcome to my own GitHub page! I'm an up-and-coming BS Computer Science student with a knack for all things technology and learning! 
 
-## :school_satchel: Education
+## :mortar_board: Education
 
 * **BS Computer Science** <br>
 New Era University <br>
@@ -10,7 +10,7 @@ New Era University <br>
 
 ## :clipboard: Certifications
 
-*
+* [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/ee08ea1c99e24d6ebf38b0e635121434)
 
 ## :wrench: Skillsets
 
