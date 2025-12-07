@@ -11,6 +11,7 @@ New Era University <br>
 ## :clipboard: Certifications
 
 * [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/ee08ea1c99e24d6ebf38b0e635121434)
+* [Oracle Foundations Associate (2025)](https://catalog-education.oracle.com/ords/certview/sharebadge?id=49B7F8E1BDC3757FC8A3BE14AE6AF6D7322260C784DC8DAF9B50A1DBB9393BE7)
 
 ## :wrench: Skillsets
 
